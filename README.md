@@ -206,7 +206,8 @@ Most tools that "detect" things overpromise. DEBRIEF does the opposite — on pu
 - ✔️ **131 automated tests pass** (`python3 -m unittest discover -s tests`, last run 2026-11-05) — parsing, merging, every enrichment, the followed/cluster logic, the report, and the hard-rule regression.
 - ✔️ **Used on real captures:** 11 capture files, 221,539 sightings, 21,338 devices — **0** randomized addresses given a vendor.
 - ✔️ **The demo reproduces the screenshot above:** 2 trackers, 3 followed devices, 12 two-radio confirmations, 1 evil-twin hint, 1 IDS alert.
-- ⏳ **Not yet field-verified:** the "followed" flag against a real planted tracker over a full day; `device_cluster_id` needs Kismet probe data, which most captures don't have.
+- ✔️ **Planted-tracker test:** a real AirTag hidden in a backpack, carried through a full day of captures, comes up flagged **followed**. Repeated several times.
+- ⏳ **Not yet field-verified:** `device_cluster_id` needs Kismet probe data, which most captures don't have.
 
 ---
 
